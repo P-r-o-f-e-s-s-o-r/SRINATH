@@ -189,7 +189,7 @@ const Hero: React.FC = () => {
 
         <div className="flex flex-col md:flex-row items-center justify-center gap-6 mb-12 sm:mb-16 w-full sm:w-auto">
           <NeonButton onClick={scrollToRegister} className="w-full sm:w-auto text-lg sm:text-xl px-8 sm:px-12 py-3 sm:py-4 shadow-[0_0_30px_rgba(0,240,255,0.2)]">
-            Start
+            Join the Battle
           </NeonButton>
         </div>
 
